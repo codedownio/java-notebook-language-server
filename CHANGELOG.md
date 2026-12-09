@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8.0
+
+- Treat .md, .typ and .tex documents as notebooks, like .ipynb
+
 ## 0.1.7.0
 
 - Transform textDocument/foldingRange, so a cell's folds land on the notebook's lines
